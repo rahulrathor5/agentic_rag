@@ -1,0 +1,6 @@
+langchain-pinecone
+langchain-text-splitter
+langhchain-tavily
+sentence-transformers
+beautifulsoup4
+langchain-huggingface
