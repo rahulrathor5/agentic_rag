@@ -7,13 +7,12 @@ BASE_DIR=Path(__file__).resolve().parents[2]
 class Settings(BaseSettings):
     app_name: str = "Enterprise IT Support Agentic RAG Copilot"
     app_env: str = "development"
-    openai_api_key: str = ""
-    groq_api_key:str=os.environ["GROQ_API_KEY"]
-    tavily_api_key: str =os.environ["TAVILY_API_KEY"]
-    pinecone_api_key: str = os.environ["PINECONE_API_KEY"]
+    groq_api_key:str
+    tavily_api_key: str 
+    pinecone_api_key: str
     pinecone_index_name: str = "fde-it-support-rag"
     pinecone_namespace: str = "company-it-kb"
-    embedding_model: str = "text-embedding-3-small"
+    embedding_model: str = "sentence-transformers/all-MiniLM-L6-v2"
     openai_model: str = "gpt-4o-mini"
     groq_model:str="openai/gpt-oss-20b"
     top_k: int = 4
